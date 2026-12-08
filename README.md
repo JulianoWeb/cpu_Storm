@@ -31,8 +31,3 @@ python main.py
 * Pillow
 
 
-
-
-
-
-
